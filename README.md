@@ -4,8 +4,8 @@ Blender 原生建模的 15 秒白天穿越机短片:2560×1440 · 30fps · H.264
 依据开源 Skill [city-sandbox-astra](https://github.com/KyrieAI-Lab/city-sandbox-astra)(MIT) 制作。
 
 ## 观看
-- 直接下载: [sjz_fpv_v1.mp4](https://github.com/zhang-lijie/sjz-university-fpv/releases/download/v1.0/sjz_fpv_v1.mp4)
-- 或本页右侧 Releases → v1.0
+- 直接下载: [sjz_fpv_v1.mp4](https://github.com/zhang-lijie/sjz-university-fpv/releases/download/v1.1/sjz_fpv_v1.mp4)
+- 或本页右侧 Releases → v1.1
 
 ## 内容
 石家庄学院南校区(高新区珠峰大街288号)。航线:俯冲进楼群 → 图书馆正立面揭示(图标+艺术字)→ 掠广场与运动场 → 全区全景收尾。
